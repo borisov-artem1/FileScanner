@@ -13,4 +13,4 @@
 ## Синтаксис команды
 
 ```bash
-scanner.exe --base <ABSOLUTE_PATH_TO_BASE_CSV> --log <ABSOLUTE_PATH_TO_LOG_FILE> --path <ABSOLUTE_PATH_TO_SCAN_DIRECTORY>
+./scanner.exe --base <ABSOLUTE_PATH_TO_BASE_CSV> --log <ABSOLUTE_PATH_TO_LOG_FILE> --path <ABSOLUTE_PATH_TO_SCAN_DIRECTORY>
